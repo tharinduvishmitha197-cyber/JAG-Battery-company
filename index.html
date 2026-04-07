@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAG (PVT) LTD | Kazuki Motorcycle Batteries</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>JAG (PVT) LTD</h1>
+      <p class="subtitle">Kazuki Motorcycle Battery Product Catalog</p>
+      <p class="subtext">Premium battery solutions for motorcycles in Sri Lanka</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn primary">View Products</a>
+        <a href="#contact" class="btn secondary">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="top-info">
+    <div class="info-card">
+      <h3>Brand</h3>
+      <p>KAZUKI</p>
+    </div>
+    <div class="info-card">
+      <h3>Category</h3>
+      <p>Motorcycle Batteries</p>
+    </div>
+    <div class="info-card">
+      <h3>Company</h3>
+      <p>JAG (PVT) LTD</p>
+    </div>
+    <div class="info-card">
+      <h3>Price List Date</h3>
+      <p>01/03/2026</p>
+    </div>
+  </section>
+
+  <section class="filters">
+    <h2>Find Your Battery</h2>
+    <div class="filter-row">
+      <input type="text" id="searchInput" placeholder="Search by model or bike name..." />
+      <select id="ahFilter">
+        <option value="all">All AH</option>
+        <option value="2.5AH">2.5AH</option>
+        <option value="4AH">4AH</option>
+        <option value="5AH">5AH</option>
+        <option value="7AH">7AH</option>
+        <option value="9AH">9AH</option>
+      </select>
+      <select id="sortFilter">
+        <option value="default">Sort By</option>
+        <option value="low-high">Price Low to High</option>
+        <option value="high-low">Price High to Low</option>
+        <option value="name-asc">Model A-Z</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="products" class="products-section">
+    <div class="section-title">
+      <h2>Motorcycle Battery Sizes & Prices</h2>
+      <p>Browse all available Kazuki motorcycle battery models</p>
+    </div>
+    <div id="productGrid" class="product-grid"></div>
+  </section>
+
+  <section class="price-table-section">
+    <div class="section-title">
+      <h2>Quick Price Table</h2>
+      <p>Simple list of all battery sizes and prices</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Type</th>
+            <th>Voltage</th>
+            <th>AH</th>
+            <th>Price (LKR)</th>
+          </tr>
+        </thead>
+        <tbody id="priceTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-card">
+      <h2>Contact Us</h2>
+      <p><strong>JAG (PVT) LTD</strong></p>
+      <p>139/2, Salgas Mawatha, Mattegoda, Sri Lanka</p>
+      <p>🌐 www.jagbattery.com</p>
+      <p>✉ info@jagbattery.com</p>
+      <p>📞 +94 71 3 990 399 | +94 71 364 36 68</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 JAG (PVT) LTD | Kazuki Motorcycle Batteries</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
